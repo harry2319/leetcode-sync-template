@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # LeetCode Auto-Sync (Smart Daily Drip)
 
 A zero-dependency, completely autonomous GitHub Actions tool that syncs your accepted LeetCode submissions directly to GitHub every night—no browser extensions, no external API keys, and zero manual effort after setup.
