@@ -1,7 +1,3 @@
-# 1. Remove any lowercase read.md if it exists
-rm -f read.md
-
-# 2. Write the updated README.md
 cat << 'EOF' > README.md
 # LeetCode Auto-Sync (Smart Daily Drip)
 
