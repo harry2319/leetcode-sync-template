@@ -1,0 +1,13 @@
+{
+  "name": "leetcode-ai-sync",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js + GitHub Actions tool to drip-sync accepted LeetCode submissions daily.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "sync": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
