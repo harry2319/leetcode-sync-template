@@ -1,5 +1,7 @@
-
+cat << 'EOF' > README.md
 # LeetCode Auto-Sync (Smart Daily Drip)
+
+> **🚀 READY TO START? READ THE [COMPLETE STEP-BY-STEP SETUP GUIDE (SETUP.md)](./SETUP.md) TO CONFIGURE YOUR ACCOUNT IN 2 MINUTES!**
 
 A zero-dependency, completely autonomous GitHub Actions tool that syncs your accepted LeetCode submissions directly to GitHub every night—no browser extensions, no external API keys, and zero manual effort after setup.
 
